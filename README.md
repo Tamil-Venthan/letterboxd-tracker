@@ -6,7 +6,7 @@
 
 **Your personal movie assistant. Track what you watch, check your lists, and get movie info from Letterboxd instantly.**
 
-This is a custom skill for the [OpenCLAW](https://github.com/StartSomethingAI/OpenClaw) agent framework. It leverages the `letterboxdpy` library to scrape public data from Letterboxd.com, allowing your AI agent to answer questions about movies and user activity.
+This is a custom skill for the [OpenCLAW](https://github.com/openclaw/openclaw) agent framework. It leverages the `letterboxdpy` library to scrape public data from Letterboxd.com, allowing your AI agent to answer questions about movies and user activity.
 
 ## Features
 
@@ -68,3 +68,4 @@ This project is licensed under the MIT License - Copyright (c) 2026 Tamil-Ventha
 
 - Built by **Tamil-Venthan**
 - Powered by [letterboxdpy](https://github.com/nmkwarren/letterboxdpy)
+
